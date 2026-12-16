@@ -273,9 +273,9 @@ header:
 <!-- Project 5 -->
 <div class="project-item">
   <div class="project-header">
-    13. <a class="project-link" href="https://github.com/Joysaha189/csi-sign-robustness" target="_blank" rel="noopener">Robustness of CSI-Based Sign Language Recognition</a>
+    5. <a class="project-link" href="https://github.com/Joysaha189/csi-sign-robustness" target="_blank" rel="noopener">Robustness of CSI-Based Sign Language Recognition</a>
     <span class="project-links">
-      [<a class="pdf" href="https://docs.google.com/viewer?url=https://raw.githubusercontent.com/Joysaha189/csi-sign-robustness/blob/main/presentations/CSI535_Final_Presentation_Group04.pptx" target="_blank" rel="noopener">Slides</a>]
+      [<a class="pdf" href="https://docs.google.com/viewer?url=https://raw.githubusercontent.com/Joysaha189/csi-sign-robustness/main/presentations/CSI535_Final_Presentation_Group04.pptx" target="_blank" rel="noopener">Slides</a>]
     </span>
   </div>
   <div class="project-separator"></div>
@@ -288,7 +288,7 @@ header:
 <!-- Project 6 -->
 <div class="project-item">
   <div class="project-header">
-    5. <a class="project-link" href="https://github.com/Joysaha189/Social-Distance-Monitoring-in-Covid19-Situation" target="_blank" rel="noopener">Social Distance Monitoring in COVID-19 Situation</a>
+    6. <a class="project-link" href="https://github.com/Joysaha189/Social-Distance-Monitoring-in-Covid19-Situation" target="_blank" rel="noopener">Social Distance Monitoring in COVID-19 Situation</a>
     <span class="project-links">
       [<a class="pdf" href="https://docs.google.com/viewer?url=https://raw.githubusercontent.com/Joysaha189/Social-Distance-Monitoring-in-Covid19-Situation/main/Files/EEE-312%20Project%20Report.pdf" target="_blank" rel="noopener">Report</a>]
       [<a class="slides" href="https://docs.google.com/viewer?url=https://raw.githubusercontent.com/Joysaha189/Social-Distance-Monitoring-in-Covid19-Situation/main/Files/EEE-312%20Project%20Presentation.pptx" target="_blank" rel="noopener">Slides</a>]
@@ -304,7 +304,7 @@ header:
 <!-- Project 7 -->
 <div class="project-item">
   <div class="project-header">
-    6. <a class="project-link" href="https://github.com/Joysaha189/IoT-Based-Remote-Heart-Rate-Monitoring-System" target="_blank" rel="noopener">IoT-Based Remote Heart Rate Monitoring System</a>
+    7. <a class="project-link" href="https://github.com/Joysaha189/IoT-Based-Remote-Heart-Rate-Monitoring-System" target="_blank" rel="noopener">IoT-Based Remote Heart Rate Monitoring System</a>
     <span class="project-links">
       [<a class="pdf" href="https://docs.google.com/viewer?url=https://raw.githubusercontent.com/Joysaha189/IoT-Based-Remote-Heart-Rate-Monitoring-System/main/Files/Project%20Report.pdf" target="_blank" rel="noopener">Report</a>]
       [<a class="slides" href="https://docs.google.com/viewer?url=https://raw.githubusercontent.com/Joysaha189/IoT-Based-Remote-Heart-Rate-Monitoring-System/main/Files/Project%20Presentation.pdf" target="_blank" rel="noopener">Slides</a>]
@@ -320,7 +320,7 @@ header:
 <!-- Project 8 -->
 <div class="project-item">
   <div class="project-header">
-    7. <a class="project-link" href="https://github.com/Joysaha189/IoT-Based-Environment-Monitor-System" target="_blank" rel="noopener">IoT-Based Environment Monitoring System</a>
+    8. <a class="project-link" href="https://github.com/Joysaha189/IoT-Based-Environment-Monitor-System" target="_blank" rel="noopener">IoT-Based Environment Monitoring System</a>
     <span class="project-links">
       [<a class="slides" href="https://docs.google.com/viewer?url=https://raw.githubusercontent.com/Joysaha189/IoT-Based-Environment-Monitor-System/main/Project%20Presentation.pdf" target="_blank" rel="noopener">Slides</a>]
     </span>
@@ -335,7 +335,7 @@ header:
 <!-- Project 9 -->
 <div class="project-item">
   <div class="project-header">
-    8. <a class="project-link" href="https://github.com/Joysaha189/Password-Based-Door-Lock-System" target="_blank" rel="noopener">Password-Based Door Lock System</a>
+    9. <a class="project-link" href="https://github.com/Joysaha189/Password-Based-Door-Lock-System" target="_blank" rel="noopener">Password-Based Door Lock System</a>
     <span class="project-links">
       [<a class="slides" href="https://docs.google.com/viewer?url=https://raw.githubusercontent.com/Joysaha189/Password-Based-Door-Lock-System/main/EEE%20304-%20Project%20Presentation.pdf" target="_blank" rel="noopener">Slides</a>]
     </span>
@@ -350,7 +350,7 @@ header:
 <!-- Project 10 -->
 <div class="project-item">
   <div class="project-header">
-    9. <a class="project-link" href="https://github.com/Joysaha189/TDM-PCM-System-Development-in-Proteus" target="_blank" rel="noopener">TDM-PCM System Development in Proteus</a>
+    10. <a class="project-link" href="https://github.com/Joysaha189/TDM-PCM-System-Development-in-Proteus" target="_blank" rel="noopener">TDM-PCM System Development in Proteus</a>
     <span class="project-links">
       [<a class="pdf" href="https://docs.google.com/viewer?url=https://raw.githubusercontent.com/Joysaha189/TDM-PCM-System-Development-in-Proteus/main/Deliverables/EEE-310-project-report-group-13.pdf" target="_blank" rel="noopener">Report</a>]
       [<a class="slides" href="https://docs.google.com/viewer?url=https://raw.githubusercontent.com/Joysaha189/TDM-PCM-System-Development-in-Proteus/main/Deliverables/eee-310-project-presentation.pptx" target="_blank" rel="noopener">Slides</a>]
@@ -366,7 +366,7 @@ header:
 <!-- Project 11 -->
 <div class="project-item">
   <div class="project-header">
-    10. <a class="project-link" href="https://github.com/Joysaha189/Elevator-With-3-Floors" target="_blank" rel="noopener">Elevator With 3 Floors</a>
+    11. <a class="project-link" href="https://github.com/Joysaha189/Elevator-With-3-Floors" target="_blank" rel="noopener">Elevator With 3 Floors</a>
     <span class="project-links">
       [<a class="slides" href="https://docs.google.com/viewer?url=https://raw.githubusercontent.com/Joysaha189/Elevator-With-3-Floors/main/Files/Group08_EEE318_Project_Presentation.pptx" target="_blank" rel="noopener">Slides</a>]
     </span>
@@ -381,7 +381,7 @@ header:
 <!-- Project 12 -->
 <div class="project-item">
   <div class="project-header">
-    11. <a class="project-link" href="https://github.com/Joysaha189/Heart-Rate-Monitor" target="_blank" rel="noopener">Heart Rate Monitor</a>
+    12. <a class="project-link" href="https://github.com/Joysaha189/Heart-Rate-Monitor" target="_blank" rel="noopener">Heart Rate Monitor</a>
     <span class="project-links">
       [<a class="slides" href="https://docs.google.com/viewer?url=https://raw.githubusercontent.com/Joysaha189/Heart-Rate-Monitor/main/Files/Project_Presentation.pdf" target="_blank" rel="noopener">Slides</a>]
     </span>
@@ -396,7 +396,7 @@ header:
 <!-- Project 13 -->
 <div class="project-item">
   <div class="project-header">
-    12. <a class="project-link" href="https://github.com/Joysaha189/Adaptive-Signal-Processing" target="_blank" rel="noopener">Adaptive Signal Processing</a>
+    13. <a class="project-link" href="https://github.com/Joysaha189/Adaptive-Signal-Processing" target="_blank" rel="noopener">Adaptive Signal Processing</a>
     <span class="project-links">
       [<a class="pdf" href="https://docs.google.com/viewer?url=https://raw.githubusercontent.com/Joysaha189/Adaptive-Signal-Processing/main/Files/Project_Report.pdf" target="_blank" rel="noopener">Report</a>]
     </span>
@@ -411,7 +411,7 @@ header:
 <!-- Project 14 -->
 <div class="project-item">
   <div class="project-header">
-    13. <a class="project-link" href="https://github.com/Joysaha189/IoT-Smart-Home-System" target="_blank" rel="noopener">IoT Smart Home System</a>
+    14. <a class="project-link" href="https://github.com/Joysaha189/IoT-Smart-Home-System" target="_blank" rel="noopener">IoT Smart Home System</a>
     <span class="project-links">
       [<a class="pdf" href="https://docs.google.com/viewer?url=https://raw.githubusercontent.com/Joysaha189/IoT-Smart-Home-System/main/Files/Project_Report.pdf" target="_blank" rel="noopener">Report</a>]
       [<a class="slides" href="https://docs.google.com/viewer?url=https://raw.githubusercontent.com/Joysaha189/IoT-Smart-Home-System/main/Files/Project_Presentation.pdf" target="_blank" rel="noopener">Slides</a>]
