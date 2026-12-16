@@ -275,7 +275,7 @@ header:
   <div class="project-header">
     13. <a class="project-link" href="https://github.com/Joysaha189/csi-sign-robustness" target="_blank" rel="noopener">Robustness of CSI-Based Sign Language Recognition</a>
     <span class="project-links">
-      [<a class="pdf" href="https://github.com/Joysaha189/csi-sign-robustness/blob/main/presentations/CSI535_Final_Presentation_Group04.pptx" target="_blank" rel="noopener">Slides</a>]
+      [<a class="pdf" href="https://docs.google.com/viewer?url=https://raw.githubusercontent.com/Joysaha189/csi-sign-robustness/blob/main/presentations/CSI535_Final_Presentation_Group04.pptx" target="_blank" rel="noopener">Slides</a>]
     </span>
   </div>
   <div class="project-separator"></div>
