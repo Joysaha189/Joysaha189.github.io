@@ -273,6 +273,21 @@ header:
 <!-- Project 5 -->
 <div class="project-item">
   <div class="project-header">
+    13. <a class="project-link" href="https://github.com/Joysaha189/csi-sign-robustness" target="_blank" rel="noopener">Robustness of CSI-Based Sign Language Recognition</a>
+    <span class="project-links">
+      [<a class="pdf" href="https://github.com/Joysaha189/csi-sign-robustness/blob/main/presentations/CSI535_Final_Presentation_Group04.pptx" target="_blank" rel="noopener">Slides</a>]
+    </span>
+  </div>
+  <div class="project-separator"></div>
+  <p class="project-desc">
+    Evaluated how deep learning models for WiFi CSI-based sign language recognition hold up under controlled noise and signal perturbations, sweeping noise levels to measure accuracy degradation across architectures.
+  </p>
+  <p class="project-keywords"><strong>Keywords:</strong> WiFi Sensing, Channel State Information, Deep Learning, Robustness</p>
+</div>
+
+<!-- Project 6 -->
+<div class="project-item">
+  <div class="project-header">
     5. <a class="project-link" href="https://github.com/Joysaha189/Social-Distance-Monitoring-in-Covid19-Situation" target="_blank" rel="noopener">Social Distance Monitoring in COVID-19 Situation</a>
     <span class="project-links">
       [<a class="pdf" href="https://docs.google.com/viewer?url=https://raw.githubusercontent.com/Joysaha189/Social-Distance-Monitoring-in-Covid19-Situation/main/Files/EEE-312%20Project%20Report.pdf" target="_blank" rel="noopener">Report</a>]
@@ -286,7 +301,7 @@ header:
   <p class="project-keywords"><strong>Keywords:</strong> Computer Vision, Public Health</p>
 </div>
 
-<!-- Project 6 -->
+<!-- Project 7 -->
 <div class="project-item">
   <div class="project-header">
     6. <a class="project-link" href="https://github.com/Joysaha189/IoT-Based-Remote-Heart-Rate-Monitoring-System" target="_blank" rel="noopener">IoT-Based Remote Heart Rate Monitoring System</a>
@@ -302,7 +317,7 @@ header:
   <p class="project-keywords"><strong>Keywords:</strong> IoT, Biomedical Signal Processing</p>
 </div>
 
-<!-- Project 7 -->
+<!-- Project 8 -->
 <div class="project-item">
   <div class="project-header">
     7. <a class="project-link" href="https://github.com/Joysaha189/IoT-Based-Environment-Monitor-System" target="_blank" rel="noopener">IoT-Based Environment Monitoring System</a>
@@ -317,7 +332,7 @@ header:
   <p class="project-keywords"><strong>Keywords:</strong> IoT, Sensors</p>
 </div>
 
-<!-- Project 8 -->
+<!-- Project 9 -->
 <div class="project-item">
   <div class="project-header">
     8. <a class="project-link" href="https://github.com/Joysaha189/Password-Based-Door-Lock-System" target="_blank" rel="noopener">Password-Based Door Lock System</a>
@@ -332,7 +347,7 @@ header:
   <p class="project-keywords"><strong>Keywords:</strong> Embedded Systems, Security</p>
 </div>
 
-<!-- Project 9 -->
+<!-- Project 10 -->
 <div class="project-item">
   <div class="project-header">
     9. <a class="project-link" href="https://github.com/Joysaha189/TDM-PCM-System-Development-in-Proteus" target="_blank" rel="noopener">TDM-PCM System Development in Proteus</a>
@@ -348,7 +363,7 @@ header:
   <p class="project-keywords"><strong>Keywords:</strong> Digital Communication, Simulation</p>
 </div>
 
-<!-- Project 10 -->
+<!-- Project 11 -->
 <div class="project-item">
   <div class="project-header">
     10. <a class="project-link" href="https://github.com/Joysaha189/Elevator-With-3-Floors" target="_blank" rel="noopener">Elevator With 3 Floors</a>
@@ -363,7 +378,7 @@ header:
   <p class="project-keywords"><strong>Keywords:</strong> Digital Systems, Logic Design</p>
 </div>
 
-<!-- Project 11 -->
+<!-- Project 12 -->
 <div class="project-item">
   <div class="project-header">
     11. <a class="project-link" href="https://github.com/Joysaha189/Heart-Rate-Monitor" target="_blank" rel="noopener">Heart Rate Monitor</a>
@@ -378,7 +393,7 @@ header:
   <p class="project-keywords"><strong>Keywords:</strong> Biomedical, Embedded Systems</p>
 </div>
 
-<!-- Project 12 -->
+<!-- Project 13 -->
 <div class="project-item">
   <div class="project-header">
     12. <a class="project-link" href="https://github.com/Joysaha189/Adaptive-Signal-Processing" target="_blank" rel="noopener">Adaptive Signal Processing</a>
@@ -393,7 +408,7 @@ header:
   <p class="project-keywords"><strong>Keywords:</strong> Signal Processing, Adaptive Filters</p>
 </div>
 
-<!-- Project 13 -->
+<!-- Project 14 -->
 <div class="project-item">
   <div class="project-header">
     13. <a class="project-link" href="https://github.com/Joysaha189/IoT-Smart-Home-System" target="_blank" rel="noopener">IoT Smart Home System</a>
